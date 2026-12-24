@@ -1,0 +1,597 @@
+{
+ "version": 1,
+ "services": [
+  {
+   "name": "Netflix",
+   "checked": "2026-12-23",
+   "plans": [
+    {
+     "name": "Standard with ads",
+     "currency": "USD",
+     "price": "8.99",
+     "source": "https://help.netflix.com/en/node/24926/us",
+     "ads": true
+    },
+    {
+     "name": "Standard",
+     "currency": "USD",
+     "price": "19.99",
+     "source": "https://help.netflix.com/en/node/24926/us"
+    },
+    {
+     "name": "Premium",
+     "currency": "USD",
+     "price": "26.99",
+     "source": "https://help.netflix.com/en/node/24926/us"
+    },
+    {
+     "name": "Standard with ads",
+     "currency": "CAD",
+     "price": "7.99",
+     "source": "https://help.netflix.com/en/node/24926/ca",
+     "ads": true
+    },
+    {
+     "name": "Standard",
+     "currency": "CAD",
+     "price": "18.99",
+     "source": "https://help.netflix.com/en/node/24926/ca"
+    },
+    {
+     "name": "Premium",
+     "currency": "CAD",
+     "price": "23.99",
+     "source": "https://help.netflix.com/en/node/24926/ca"
+    }
+   ],
+   "group": "video"
+  },
+  {
+   "name": "Disney+",
+   "checked": "2026-12-23",
+   "plans": [
+    {
+     "name": "With ads",
+     "currency": "USD",
+     "price": "12.49",
+     "source": "https://help.disneyplus.com/article/disneyplus-en-us-price",
+     "ads": true
+    },
+    {
+     "name": "Premium",
+     "currency": "USD",
+     "price": "21.49",
+     "source": "https://help.disneyplus.com/article/disneyplus-en-us-price"
+    },
+    {
+     "name": "Premium, paid yearly",
+     "currency": "USD",
+     "price": "214.99",
+     "source": "https://help.disneyplus.com/article/disneyplus-en-us-price",
+     "yearly": true
+    },
+    {
+     "name": "Standard with ads",
+     "currency": "CAD",
+     "price": "8.99",
+     "source": "https://help.disneyplus.com/article/disneyplus-en-ca-price",
+     "ads": true
+    },
+    {
+     "name": "Standard",
+     "currency": "CAD",
+     "price": "15.99",
+     "source": "https://help.disneyplus.com/article/disneyplus-en-ca-price"
+    },
+    {
+     "name": "Standard, paid yearly",
+     "currency": "CAD",
+     "price": "159.99",
+     "source": "https://help.disneyplus.com/article/disneyplus-en-ca-price",
+     "yearly": true
+    },
+    {
+     "name": "Premium",
+     "currency": "CAD",
+     "price": "16.99",
+     "source": "https://help.disneyplus.com/article/disneyplus-en-ca-price"
+    },
+    {
+     "name": "Premium, paid yearly",
+     "currency": "CAD",
+     "price": "169.99",
+     "source": "https://help.disneyplus.com/article/disneyplus-en-ca-price",
+     "yearly": true
+    }
+   ],
+   "group": "video"
+  },
+  {
+   "name": "Hulu",
+   "checked": "2026-12-23",
+   "plans": [
+    {
+     "name": "With ads",
+     "currency": "USD",
+     "price": "12.49",
+     "source": "https://help.hulu.com/article/hulu-how-much-does-hulu-cost",
+     "ads": true
+    },
+    {
+     "name": "With ads, paid yearly",
+     "currency": "USD",
+     "price": "124.99",
+     "source": "https://help.hulu.com/article/hulu-how-much-does-hulu-cost",
+     "yearly": true,
+     "ads": true
+    },
+    {
+     "name": "Premium",
+     "currency": "USD",
+     "price": "21.49",
+     "source": "https://help.hulu.com/article/hulu-how-much-does-hulu-cost"
+    }
+   ],
+   "group": "video"
+  },
+  {
+   "name": "Crave",
+   "checked": "2026-12-23",
+   "plans": [
+    {
+     "name": "Standard with ads",
+     "currency": "CAD",
+     "price": "11.99",
+     "source": "https://www.crave.ca/en/subscribe",
+     "ads": true
+    },
+    {
+     "name": "Premium",
+     "currency": "CAD",
+     "price": "22.00",
+     "source": "https://www.crave.ca/en/subscribe"
+    }
+   ],
+   "group": "video"
+  },
+  {
+   "name": "HBO Max",
+   "checked": "2026-12-23",
+   "plans": [
+    {
+     "name": "Basic with ads",
+     "currency": "USD",
+     "price": "10.99",
+     "source": "https://www.hbomax.com/",
+     "ads": true
+    },
+    {
+     "name": "Standard",
+     "currency": "USD",
+     "price": "18.49",
+     "source": "https://www.hbomax.com/"
+    },
+    {
+     "name": "Premium",
+     "currency": "USD",
+     "price": "22.99",
+     "source": "https://www.hbomax.com/"
+    }
+   ],
+   "group": "video"
+  },
+  {
+   "name": "Paramount+",
+   "checked": "2026-12-23",
+   "plans": [
+    {
+     "name": "Essential",
+     "currency": "USD",
+     "price": "8.99",
+     "source": "https://www.paramountplus.com/account/signup/pickplan/",
+     "ads": true
+    },
+    {
+     "name": "Premium",
+     "currency": "USD",
+     "price": "13.99",
+     "source": "https://www.paramountplus.com/account/signup/pickplan/"
+    },
+    {
+     "name": "Lowest-priced plan",
+     "currency": "CAD",
+     "price": "7.99",
+     "source": "https://www.paramountplus.com/ca/",
+     "ads": true,
+     "note": "This plan may show ads."
+    }
+   ],
+   "group": "video"
+  },
+  {
+   "name": "Peacock",
+   "checked": "2026-12-23",
+   "plans": [],
+   "group": "video"
+  },
+  {
+   "name": "Apple TV",
+   "checked": "2026-12-23",
+   "plans": [
+    {
+     "name": "Monthly",
+     "currency": "USD",
+     "price": "14.99",
+     "source": "https://www.apple.com/apple-tv/"
+    },
+    {
+     "name": "Monthly",
+     "currency": "CAD",
+     "price": "14.99",
+     "source": "https://www.apple.com/ca/apple-tv/"
+    }
+   ],
+   "group": "video"
+  },
+  {
+   "name": "YouTube Premium",
+   "checked": "2026-12-23",
+   "plans": [
+    {
+     "name": "Premium Lite",
+     "currency": "USD",
+     "price": "8.99",
+     "source": "https://www.youtube.com/premium",
+     "ads": true,
+     "note": "Music videos can still have ads."
+    },
+    {
+     "name": "Individual",
+     "currency": "USD",
+     "price": "15.99",
+     "source": "https://www.youtube.com/premium"
+    },
+    {
+     "name": "Individual, 12 months at once",
+     "currency": "USD",
+     "price": "159.99",
+     "source": "https://www.youtube.com/premium",
+     "yearly": true,
+     "note": "It doesn't renew by itself."
+    },
+    {
+     "name": "Premium Lite",
+     "currency": "CAD",
+     "price": "7.99",
+     "source": "https://www.youtube.com/premium",
+     "ads": true,
+     "note": "Music videos can still have ads."
+    },
+    {
+     "name": "Individual",
+     "currency": "CAD",
+     "price": "12.99",
+     "source": "https://www.youtube.com/premium"
+    },
+    {
+     "name": "Individual, 12 months at once",
+     "currency": "CAD",
+     "price": "129.99",
+     "source": "https://www.youtube.com/premium",
+     "yearly": true,
+     "note": "It doesn't renew by itself."
+    }
+   ]
+  },
+  {
+   "name": "Spotify",
+   "checked": "2026-12-23",
+   "plans": [
+    {
+     "name": "Individual",
+     "currency": "USD",
+     "price": "12.99",
+     "source": "https://www.spotify.com/us/premium/"
+    },
+    {
+     "name": "Individual",
+     "currency": "CAD",
+     "price": "13.99",
+     "source": "https://www.spotify.com/ca-en/premium/"
+    }
+   ],
+   "group": "music"
+  },
+  {
+   "name": "Apple Music",
+   "checked": "2026-12-23",
+   "plans": [
+    {
+     "name": "Individual",
+     "currency": "USD",
+     "price": "11.99",
+     "source": "https://www.apple.com/apple-music/"
+    },
+    {
+     "name": "Individual",
+     "currency": "CAD",
+     "price": "11.99",
+     "source": "https://www.apple.com/ca/apple-music/"
+    }
+   ],
+   "group": "music"
+  },
+  {
+   "name": "iCloud+",
+   "checked": "2026-12-23",
+   "plans": [
+    {
+     "name": "50 GB",
+     "currency": "USD",
+     "price": "0.99",
+     "source": "https://support.apple.com/en-us/108047",
+     "gb": 50
+    },
+    {
+     "name": "200 GB",
+     "currency": "USD",
+     "price": "2.99",
+     "source": "https://support.apple.com/en-us/108047",
+     "gb": 200
+    },
+    {
+     "name": "2 TB",
+     "currency": "USD",
+     "price": "9.99",
+     "source": "https://support.apple.com/en-us/108047",
+     "gb": 2000
+    },
+    {
+     "name": "6 TB",
+     "currency": "USD",
+     "price": "29.99",
+     "source": "https://support.apple.com/en-us/108047",
+     "gb": 6000
+    },
+    {
+     "name": "12 TB",
+     "currency": "USD",
+     "price": "59.99",
+     "source": "https://support.apple.com/en-us/108047",
+     "gb": 12000
+    },
+    {
+     "name": "50 GB",
+     "currency": "CAD",
+     "price": "1.29",
+     "source": "https://support.apple.com/en-us/108047",
+     "gb": 50
+    },
+    {
+     "name": "200 GB",
+     "currency": "CAD",
+     "price": "3.99",
+     "source": "https://support.apple.com/en-us/108047",
+     "gb": 200
+    },
+    {
+     "name": "2 TB",
+     "currency": "CAD",
+     "price": "12.99",
+     "source": "https://support.apple.com/en-us/108047",
+     "gb": 2000
+    },
+    {
+     "name": "6 TB",
+     "currency": "CAD",
+     "price": "39.99",
+     "source": "https://support.apple.com/en-us/108047",
+     "gb": 6000
+    },
+    {
+     "name": "12 TB",
+     "currency": "CAD",
+     "price": "79.99",
+     "source": "https://support.apple.com/en-us/108047",
+     "gb": 12000
+    }
+   ],
+   "group": "storage"
+  },
+  {
+   "name": "Google One",
+   "checked": "2026-12-23",
+   "plans": [
+    {
+     "name": "Basic, 100 GB",
+     "currency": "USD",
+     "price": "1.99",
+     "source": "https://one.google.com/about/plans",
+     "gb": 100
+    },
+    {
+     "name": "AI Plus, 2 TB",
+     "currency": "USD",
+     "price": "9.99",
+     "source": "https://one.google.com/about/plans",
+     "gb": 2000
+    },
+    {
+     "name": "AI Pro, 5 TB",
+     "currency": "USD",
+     "price": "19.99",
+     "source": "https://one.google.com/about/plans",
+     "gb": 5000
+    },
+    {
+     "name": "Basic, 100 GB",
+     "currency": "CAD",
+     "price": "2.79",
+     "source": "https://one.google.com/about/plans",
+     "gb": 100
+    },
+    {
+     "name": "AI Plus, 2 TB",
+     "currency": "CAD",
+     "price": "13.99",
+     "source": "https://one.google.com/about/plans",
+     "gb": 2000
+    },
+    {
+     "name": "AI Pro, 5 TB",
+     "currency": "CAD",
+     "price": "26.99",
+     "source": "https://one.google.com/about/plans",
+     "gb": 5000
+    }
+   ],
+   "group": "storage"
+  },
+  {
+   "name": "Dropbox",
+   "checked": "2026-12-23",
+   "plans": [],
+   "group": "storage"
+  },
+  {
+   "name": "Microsoft 365",
+   "checked": "2026-12-23",
+   "plans": [
+    {
+     "name": "Personal",
+     "currency": "USD",
+     "price": "9.99",
+     "source": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products"
+    },
+    {
+     "name": "Personal, paid yearly",
+     "currency": "USD",
+     "price": "99.99",
+     "source": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products",
+     "yearly": true
+    },
+    {
+     "name": "Family",
+     "currency": "USD",
+     "price": "12.99",
+     "source": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products"
+    },
+    {
+     "name": "Family, paid yearly",
+     "currency": "USD",
+     "price": "129.99",
+     "source": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products",
+     "yearly": true
+    },
+    {
+     "name": "Personal",
+     "currency": "CAD",
+     "price": "11.50",
+     "source": "https://www.microsoft.com/en-ca/microsoft-365/buy/compare-all-microsoft-365-products"
+    },
+    {
+     "name": "Personal, paid yearly",
+     "currency": "CAD",
+     "price": "115.00",
+     "source": "https://www.microsoft.com/en-ca/microsoft-365/buy/compare-all-microsoft-365-products",
+     "yearly": true
+    },
+    {
+     "name": "Family",
+     "currency": "CAD",
+     "price": "14.50",
+     "source": "https://www.microsoft.com/en-ca/microsoft-365/buy/compare-all-microsoft-365-products"
+    },
+    {
+     "name": "Family, paid yearly",
+     "currency": "CAD",
+     "price": "145.00",
+     "source": "https://www.microsoft.com/en-ca/microsoft-365/buy/compare-all-microsoft-365-products",
+     "yearly": true
+    }
+   ]
+  },
+  {
+   "name": "ChatGPT",
+   "checked": "2026-12-23",
+   "plans": [
+    {
+     "name": "Go",
+     "currency": "USD",
+     "price": "8.00",
+     "source": "https://chatgpt.com/pricing",
+     "ads": true,
+     "note": "This plan may show ads."
+    },
+    {
+     "name": "Plus",
+     "currency": "USD",
+     "price": "20.00",
+     "source": "https://chatgpt.com/pricing"
+    },
+    {
+     "name": "Go",
+     "currency": "CAD",
+     "price": "11.00",
+     "source": "https://chatgpt.com/pricing",
+     "ads": true,
+     "note": "This plan may show ads."
+    },
+    {
+     "name": "Plus",
+     "currency": "CAD",
+     "price": "25.00",
+     "source": "https://chatgpt.com/pricing"
+    }
+   ],
+   "group": "ai"
+  },
+  {
+   "name": "Claude",
+   "checked": "2026-12-23",
+   "plans": [
+    {
+     "name": "Pro",
+     "currency": "USD",
+     "price": "20.00",
+     "source": "https://claude.com/pricing"
+    },
+    {
+     "name": "Pro, paid yearly",
+     "currency": "USD",
+     "price": "200.00",
+     "source": "https://claude.com/pricing",
+     "yearly": true
+    }
+   ],
+   "group": "ai"
+  },
+  {
+   "name": "Amazon Prime",
+   "checked": "2026-12-23",
+   "plans": [
+    {
+     "name": "Prime Video only",
+     "currency": "USD",
+     "price": "8.99",
+     "source": "https://www.amazon.com/gp/help/customer/display.html?nodeId=G34EUPKVMYFW8N2U",
+     "ads": true,
+     "note": "No free delivery, and it may show ads."
+    },
+    {
+     "name": "Monthly",
+     "currency": "USD",
+     "price": "14.99",
+     "source": "https://www.amazon.com/gp/help/customer/display.html?nodeId=G34EUPKVMYFW8N2U"
+    },
+    {
+     "name": "Paid yearly",
+     "currency": "USD",
+     "price": "139.00",
+     "source": "https://www.amazon.com/gp/help/customer/display.html?nodeId=G34EUPKVMYFW8N2U",
+     "yearly": true
+    }
+   ]
+  }
+ ]
+}
