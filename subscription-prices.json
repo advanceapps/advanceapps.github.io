@@ -1,5 +1,5 @@
 {
- "version": 3,
+ "version": 4,
  "services": [
   {
    "name": "Netflix",
@@ -10,38 +10,50 @@
      "currency": "USD",
      "price": "8.99",
      "source": "https://help.netflix.com/en/node/24926/us",
-     "ads": true
+     "ads": true,
+     "similar": "video-ads",
+     "difference": "Different shows and movies. Full HD on 2 devices at once. Some titles are not included."
     },
     {
      "name": "Standard",
      "currency": "USD",
      "price": "19.99",
-     "source": "https://help.netflix.com/en/node/24926/us"
+     "source": "https://help.netflix.com/en/node/24926/us",
+     "similar": "video-hd",
+     "difference": "Different shows and movies. Full HD on 2 devices at once."
     },
     {
      "name": "Premium",
      "currency": "USD",
      "price": "26.99",
-     "source": "https://help.netflix.com/en/node/24926/us"
+     "source": "https://help.netflix.com/en/node/24926/us",
+     "similar": "video-4k",
+     "difference": "Different shows and movies. 4K on 4 devices at once."
     },
     {
      "name": "Standard with ads",
      "currency": "CAD",
      "price": "7.99",
      "source": "https://help.netflix.com/en/node/24926/ca",
-     "ads": true
+     "ads": true,
+     "similar": "video-ads",
+     "difference": "Different shows and movies. Full HD on 2 devices at once. Some titles are not included."
     },
     {
      "name": "Standard",
      "currency": "CAD",
      "price": "18.99",
-     "source": "https://help.netflix.com/en/node/24926/ca"
+     "source": "https://help.netflix.com/en/node/24926/ca",
+     "similar": "video-hd",
+     "difference": "Different shows and movies. Full HD on 2 devices at once."
     },
     {
      "name": "Premium",
      "currency": "CAD",
      "price": "23.99",
-     "source": "https://help.netflix.com/en/node/24926/ca"
+     "source": "https://help.netflix.com/en/node/24926/ca",
+     "similar": "video-4k",
+     "difference": "Different shows and movies. 4K on 4 devices at once."
     }
    ]
   },
@@ -54,53 +66,69 @@
      "currency": "USD",
      "price": "12.49",
      "source": "https://help.disneyplus.com/article/disneyplus-en-us-price",
-     "ads": true
+     "ads": true,
+     "similar": "video-ads",
+     "difference": "Different shows and movies. Up to 4K."
     },
     {
      "name": "Premium",
      "currency": "USD",
      "price": "21.49",
-     "source": "https://help.disneyplus.com/article/disneyplus-en-us-price"
+     "source": "https://help.disneyplus.com/article/disneyplus-en-us-price",
+     "similar": "video-4k",
+     "difference": "Different shows and movies. Up to 4K. Some live shows have ads."
     },
     {
      "name": "Premium, paid yearly",
      "currency": "USD",
      "price": "214.99",
      "source": "https://help.disneyplus.com/article/disneyplus-en-us-price",
-     "yearly": true
+     "yearly": true,
+     "similar": "video-4k",
+     "difference": "Different shows and movies. Up to 4K. Some live shows have ads."
     },
     {
      "name": "Standard with ads",
      "currency": "CAD",
      "price": "8.99",
      "source": "https://help.disneyplus.com/article/disneyplus-en-ca-price",
-     "ads": true
+     "ads": true,
+     "similar": "video-ads",
+     "difference": "Different shows and movies. Full HD on 2 devices at once."
     },
     {
      "name": "Standard",
      "currency": "CAD",
      "price": "15.99",
-     "source": "https://help.disneyplus.com/article/disneyplus-en-ca-price"
+     "source": "https://help.disneyplus.com/article/disneyplus-en-ca-price",
+     "similar": "video-hd",
+     "difference": "Different shows and movies. Full HD on 2 devices at once. Some live shows may have ads."
     },
     {
      "name": "Standard, paid yearly",
      "currency": "CAD",
      "price": "159.99",
      "source": "https://help.disneyplus.com/article/disneyplus-en-ca-price",
-     "yearly": true
+     "yearly": true,
+     "similar": "video-hd",
+     "difference": "Different shows and movies. Full HD on 2 devices at once. Some live shows may have ads."
     },
     {
      "name": "Premium",
      "currency": "CAD",
      "price": "16.99",
-     "source": "https://help.disneyplus.com/article/disneyplus-en-ca-price"
+     "source": "https://help.disneyplus.com/article/disneyplus-en-ca-price",
+     "similar": "video-4k",
+     "difference": "Different shows and movies. Up to 4K on 4 devices at once. Some live shows may have ads."
     },
     {
      "name": "Premium, paid yearly",
      "currency": "CAD",
      "price": "169.99",
      "source": "https://help.disneyplus.com/article/disneyplus-en-ca-price",
-     "yearly": true
+     "yearly": true,
+     "similar": "video-4k",
+     "difference": "Different shows and movies. Up to 4K on 4 devices at once. Some live shows may have ads."
     }
    ]
   },
@@ -113,7 +141,9 @@
      "currency": "USD",
      "price": "12.49",
      "source": "https://help.hulu.com/article/hulu-how-much-does-hulu-cost",
-     "ads": true
+     "ads": true,
+     "similar": "video-ads",
+     "difference": "Different shows and movies. Up to 4K."
     },
     {
      "name": "With ads, paid yearly",
@@ -121,13 +151,17 @@
      "price": "124.99",
      "source": "https://help.hulu.com/article/hulu-how-much-does-hulu-cost",
      "yearly": true,
-     "ads": true
+     "ads": true,
+     "similar": "video-ads",
+     "difference": "Different shows and movies. Up to 4K."
     },
     {
      "name": "Premium",
      "currency": "USD",
      "price": "21.49",
-     "source": "https://help.hulu.com/article/hulu-how-much-does-hulu-cost"
+     "source": "https://help.hulu.com/article/hulu-how-much-does-hulu-cost",
+     "similar": "video-4k",
+     "difference": "Different shows and movies. Up to 4K. A few shows have ads."
     }
    ]
   },
@@ -140,13 +174,17 @@
      "currency": "CAD",
      "price": "11.99",
      "source": "https://www.crave.ca/en/subscribe",
-     "ads": true
+     "ads": true,
+     "similar": "video-ads",
+     "difference": "Different shows and movies. Full HD on 2 devices at once."
     },
     {
      "name": "Premium",
      "currency": "CAD",
      "price": "22.00",
-     "source": "https://www.crave.ca/en/subscribe"
+     "source": "https://www.crave.ca/en/subscribe",
+     "similar": "video-4k",
+     "difference": "Different shows and movies. Up to 4K on 4 devices at once. Live events and some titles have ads."
     }
    ]
   },
@@ -159,19 +197,25 @@
      "currency": "USD",
      "price": "10.99",
      "source": "https://www.hbomax.com/",
-     "ads": true
+     "ads": true,
+     "similar": "video-ads",
+     "difference": "Different shows and movies. Full HD on 2 devices at once."
     },
     {
      "name": "Standard",
      "currency": "USD",
      "price": "18.49",
-     "source": "https://www.hbomax.com/"
+     "source": "https://www.hbomax.com/",
+     "similar": "video-hd",
+     "difference": "Different shows and movies. Full HD on 2 devices at once. Some live shows have ads."
     },
     {
      "name": "Premium",
      "currency": "USD",
      "price": "22.99",
-     "source": "https://www.hbomax.com/"
+     "source": "https://www.hbomax.com/",
+     "similar": "video-4k",
+     "difference": "Different shows and movies. 4K on 4 devices at once. Some live shows have ads."
     },
     {
      "name": "Basic with ads, paid yearly",
@@ -179,21 +223,27 @@
      "price": "109.99",
      "source": "https://www.hbomax.com/",
      "yearly": true,
-     "ads": true
+     "ads": true,
+     "similar": "video-ads",
+     "difference": "Different shows and movies. Full HD on 2 devices at once."
     },
     {
      "name": "Standard, paid yearly",
      "currency": "USD",
      "price": "184.99",
      "source": "https://www.hbomax.com/",
-     "yearly": true
+     "yearly": true,
+     "similar": "video-hd",
+     "difference": "Different shows and movies. Full HD on 2 devices at once. Some live shows have ads."
     },
     {
      "name": "Premium, paid yearly",
      "currency": "USD",
      "price": "229.99",
      "source": "https://www.hbomax.com/",
-     "yearly": true
+     "yearly": true,
+     "similar": "video-4k",
+     "difference": "Different shows and movies. 4K on 4 devices at once. Some live shows have ads."
     }
    ]
   },
@@ -206,13 +256,17 @@
      "currency": "USD",
      "price": "8.99",
      "source": "https://www.paramountplus.com/account/signup/pickplan/",
-     "ads": true
+     "ads": true,
+     "similar": "video-ads",
+     "difference": "Different shows and movies. 3 devices at once. Some live sports are included."
     },
     {
      "name": "Premium",
      "currency": "USD",
      "price": "13.99",
-     "source": "https://www.paramountplus.com/account/signup/pickplan/"
+     "source": "https://www.paramountplus.com/account/signup/pickplan/",
+     "similar": "video-4k",
+     "difference": "Different shows and movies. 4K on select titles. Live TV has ads."
     },
     {
      "name": "Lowest-priced plan",
@@ -237,13 +291,17 @@
      "name": "Monthly",
      "currency": "USD",
      "price": "14.99",
-     "source": "https://www.apple.com/apple-tv/"
+     "source": "https://www.apple.com/apple-tv/",
+     "similar": "video-hd",
+     "difference": "Apple's own shows and movies, and some live sports."
     },
     {
      "name": "Monthly",
      "currency": "CAD",
      "price": "14.99",
-     "source": "https://www.apple.com/ca/apple-tv/"
+     "source": "https://www.apple.com/ca/apple-tv/",
+     "similar": "video-hd",
+     "difference": "Apple's own shows and movies, and some live sports."
     }
    ]
   },
@@ -342,14 +400,18 @@
      "currency": "USD",
      "price": "12.99",
      "source": "https://www.spotify.com/us/premium/",
-     "match": "music-individual"
+     "match": "music-individual",
+     "similar": "music-individual",
+     "difference": "Podcasts and audiobooks are included."
     },
     {
      "name": "Individual",
      "currency": "CAD",
      "price": "13.99",
      "source": "https://www.spotify.com/ca-en/premium/",
-     "match": "music-individual"
+     "match": "music-individual",
+     "similar": "music-individual",
+     "difference": "Podcasts and audiobooks are included."
     },
     {
      "name": "Duo",
@@ -362,7 +424,9 @@
      "currency": "USD",
      "price": "21.99",
      "source": "https://www.spotify.com/us/premium/",
-     "match": "music-family"
+     "match": "music-family",
+     "similar": "music-family",
+     "difference": "Podcasts and audiobooks are included."
     },
     {
      "name": "Duo",
@@ -375,7 +439,9 @@
      "currency": "CAD",
      "price": "23.99",
      "source": "https://www.spotify.com/ca-en/premium/",
-     "match": "music-family"
+     "match": "music-family",
+     "similar": "music-family",
+     "difference": "Podcasts and audiobooks are included."
     }
    ],
    "group": "music",
@@ -406,7 +472,9 @@
      "price": "11.99",
      "source": "https://www.apple.com/apple-music/",
      "match": "music-individual",
-     "note": "No podcasts or audiobooks."
+     "note": "No podcasts or audiobooks.",
+     "similar": "music-individual",
+     "difference": "No podcasts or audiobooks."
     },
     {
      "name": "Individual",
@@ -414,7 +482,9 @@
      "price": "11.99",
      "source": "https://www.apple.com/ca/apple-music/",
      "match": "music-individual",
-     "note": "No podcasts or audiobooks."
+     "note": "No podcasts or audiobooks.",
+     "similar": "music-individual",
+     "difference": "No podcasts or audiobooks."
     },
     {
      "name": "Family",
@@ -422,7 +492,9 @@
      "price": "19.99",
      "source": "https://www.apple.com/apple-music/",
      "match": "music-family",
-     "note": "No podcasts or audiobooks."
+     "note": "No podcasts or audiobooks.",
+     "similar": "music-family",
+     "difference": "No podcasts or audiobooks."
     },
     {
      "name": "Family",
@@ -430,7 +502,9 @@
      "price": "19.99",
      "source": "https://www.apple.com/ca/apple-music/",
      "match": "music-family",
-     "note": "No podcasts or audiobooks."
+     "note": "No podcasts or audiobooks.",
+     "similar": "music-family",
+     "difference": "No podcasts or audiobooks."
     }
    ],
    "group": "music",
@@ -462,7 +536,9 @@
      "price": "11.99",
      "source": "https://tidal.com/pricing",
      "match": "music-individual",
-     "note": "Music only. Audiobooks aren't listed."
+     "note": "Music only. Audiobooks aren't listed.",
+     "similar": "music-individual",
+     "difference": "Music only. Audiobooks aren't listed."
     },
     {
      "name": "Family",
@@ -470,7 +546,9 @@
      "price": "19.99",
      "source": "https://tidal.com/pricing",
      "match": "music-family",
-     "note": "Music only. Audiobooks aren't listed."
+     "note": "Music only. Audiobooks aren't listed.",
+     "similar": "music-family",
+     "difference": "Music only. Audiobooks aren't listed."
     },
     {
      "name": "Individual",
@@ -478,7 +556,9 @@
      "price": "11.99",
      "source": "https://tidal.com/pricing",
      "match": "music-individual",
-     "note": "Music only. Audiobooks aren't listed."
+     "note": "Music only. Audiobooks aren't listed.",
+     "similar": "music-individual",
+     "difference": "Music only. Audiobooks aren't listed."
     },
     {
      "name": "Family",
@@ -486,7 +566,9 @@
      "price": "19.99",
      "source": "https://tidal.com/pricing",
      "match": "music-family",
-     "note": "Music only. Audiobooks aren't listed."
+     "note": "Music only. Audiobooks aren't listed.",
+     "similar": "music-family",
+     "difference": "Music only. Audiobooks aren't listed."
     }
    ],
    "deals": [
@@ -514,7 +596,9 @@
      "name": "Individual",
      "currency": "USD",
      "price": "11.99",
-     "source": "https://www.youtube.com/musicpremium"
+     "source": "https://www.youtube.com/musicpremium",
+     "similar": "music-individual",
+     "difference": "Music videos are included. Lossless sound isn't listed."
     },
     {
      "name": "Individual, 12 months at once",
@@ -522,19 +606,25 @@
      "price": "119.99",
      "source": "https://www.youtube.com/musicpremium",
      "yearly": true,
-     "note": "It doesn't renew by itself."
+     "note": "It doesn't renew by itself.",
+     "similar": "music-individual",
+     "difference": "Music videos are included. Lossless sound isn't listed."
     },
     {
      "name": "Family",
      "currency": "USD",
      "price": "18.99",
-     "source": "https://www.youtube.com/musicpremium"
+     "source": "https://www.youtube.com/musicpremium",
+     "similar": "music-family",
+     "difference": "Music videos are included. Lossless sound isn't listed."
     },
     {
      "name": "Individual",
      "currency": "CAD",
      "price": "10.99",
-     "source": "https://www.youtube.com/musicpremium"
+     "source": "https://www.youtube.com/musicpremium",
+     "similar": "music-individual",
+     "difference": "Music videos are included. Lossless sound isn't listed."
     },
     {
      "name": "Individual, 12 months at once",
@@ -542,13 +632,17 @@
      "price": "109.99",
      "source": "https://www.youtube.com/musicpremium",
      "yearly": true,
-     "note": "It doesn't renew by itself."
+     "note": "It doesn't renew by itself.",
+     "similar": "music-individual",
+     "difference": "Music videos are included. Lossless sound isn't listed."
     },
     {
      "name": "Family",
      "currency": "CAD",
      "price": "16.99",
-     "source": "https://www.youtube.com/musicpremium"
+     "source": "https://www.youtube.com/musicpremium",
+     "similar": "music-family",
+     "difference": "Music videos are included. Lossless sound isn't listed."
     }
    ],
    "deals": [
@@ -591,7 +685,9 @@
      "currency": "USD",
      "price": "9.99",
      "source": "https://support.apple.com/en-us/108047",
-     "gb": 2000
+     "gb": 2000,
+     "similar": "storage-2tb",
+     "difference": "The same space, but for iCloud and not Google Drive or Gmail. Google's AI features are not included."
     },
     {
      "name": "6 TB",
@@ -626,7 +722,9 @@
      "currency": "CAD",
      "price": "12.99",
      "source": "https://support.apple.com/en-us/108047",
-     "gb": 2000
+     "gb": 2000,
+     "similar": "storage-2tb",
+     "difference": "The same space, but for iCloud and not Google Drive or Gmail. Google's AI features are not included."
     },
     {
      "name": "6 TB",
@@ -660,7 +758,9 @@
      "currency": "USD",
      "price": "9.99",
      "source": "https://one.google.com/about/plans",
-     "gb": 2000
+     "gb": 2000,
+     "similar": "storage-2tb",
+     "difference": "The same space, but for Google Photos, Drive and Gmail and not iCloud. Google's AI features are included."
     },
     {
      "name": "AI Pro, 5 TB",
@@ -681,7 +781,9 @@
      "currency": "CAD",
      "price": "13.99",
      "source": "https://one.google.com/about/plans",
-     "gb": 2000
+     "gb": 2000,
+     "similar": "storage-2tb",
+     "difference": "The same space, but for Google Photos, Drive and Gmail and not iCloud. Google's AI features are included."
     },
     {
      "name": "AI Pro, 5 TB",
@@ -797,7 +899,9 @@
      "name": "Plus",
      "currency": "USD",
      "price": "20.00",
-     "source": "https://chatgpt.com/pricing"
+     "source": "https://chatgpt.com/pricing",
+     "similar": "ai-standard",
+     "difference": "A different AI. Features and usage limits differ. Image creation is included."
     },
     {
      "name": "Go",
@@ -811,7 +915,25 @@
      "name": "Plus",
      "currency": "CAD",
      "price": "25.00",
-     "source": "https://chatgpt.com/pricing"
+     "source": "https://chatgpt.com/pricing",
+     "similar": "ai-standard",
+     "difference": "A different AI. Features and usage limits differ. Image creation is included."
+    },
+    {
+     "name": "Pro 100",
+     "currency": "USD",
+     "price": "100.00",
+     "source": "https://chatgpt.com/pricing",
+     "similar": "ai-high",
+     "difference": "A different AI. Features and usage limits differ. Image creation is included."
+    },
+    {
+     "name": "Pro 100",
+     "currency": "CAD",
+     "price": "136.00",
+     "source": "https://chatgpt.com/pricing",
+     "similar": "ai-high",
+     "difference": "A different AI. Features and usage limits differ. Image creation is included."
     }
    ]
   },
@@ -823,20 +945,26 @@
      "name": "Pro",
      "currency": "USD",
      "price": "20.00",
-     "source": "https://claude.com/pricing"
+     "source": "https://claude.com/pricing",
+     "similar": "ai-standard",
+     "difference": "A different AI. Features and usage limits differ. Claude Code is included."
     },
     {
      "name": "Pro, paid yearly",
      "currency": "USD",
      "price": "200.00",
      "source": "https://claude.com/pricing",
-     "yearly": true
+     "yearly": true,
+     "similar": "ai-standard",
+     "difference": "A different AI. Features and usage limits differ. Claude Code is included."
     },
     {
      "name": "Max",
      "currency": "USD",
      "price": "100.00",
-     "source": "https://claude.com/pricing"
+     "source": "https://claude.com/pricing",
+     "similar": "ai-high",
+     "difference": "A different AI. Features and usage limits differ. Claude Code is included."
     },
     {
      "name": "Ultra",
@@ -848,20 +976,26 @@
      "name": "Pro",
      "currency": "CAD",
      "price": "28.00",
-     "source": "https://claude.com/pricing"
+     "source": "https://claude.com/pricing",
+     "similar": "ai-standard",
+     "difference": "A different AI. Features and usage limits differ. Claude Code is included."
     },
     {
      "name": "Pro, paid yearly",
      "currency": "CAD",
      "price": "280.00",
      "source": "https://claude.com/pricing",
-     "yearly": true
+     "yearly": true,
+     "similar": "ai-standard",
+     "difference": "A different AI. Features and usage limits differ. Claude Code is included."
     },
     {
      "name": "Max",
      "currency": "CAD",
      "price": "140.00",
-     "source": "https://claude.com/pricing"
+     "source": "https://claude.com/pricing",
+     "similar": "ai-high",
+     "difference": "A different AI. Features and usage limits differ. Claude Code is included."
     },
     {
      "name": "Ultra",
