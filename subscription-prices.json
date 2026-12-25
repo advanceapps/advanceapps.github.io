@@ -1,9 +1,9 @@
 {
- "version": 4,
+ "version": 5,
  "services": [
   {
    "name": "Netflix",
-   "checked": "2026-12-25",
+   "checked": "2026-12-24",
    "plans": [
     {
      "name": "Standard with ads",
@@ -59,7 +59,7 @@
   },
   {
    "name": "Disney+",
-   "checked": "2026-12-25",
+   "checked": "2026-12-24",
    "plans": [
     {
      "name": "With ads",
@@ -134,7 +134,7 @@
   },
   {
    "name": "Hulu",
-   "checked": "2026-12-25",
+   "checked": "2026-12-24",
    "plans": [
     {
      "name": "With ads",
@@ -167,7 +167,7 @@
   },
   {
    "name": "Crave",
-   "checked": "2026-12-25",
+   "checked": "2026-12-24",
    "plans": [
     {
      "name": "Standard with ads",
@@ -190,7 +190,7 @@
   },
   {
    "name": "HBO Max",
-   "checked": "2026-12-25",
+   "checked": "2026-12-24",
    "plans": [
     {
      "name": "Basic with ads",
@@ -249,7 +249,7 @@
   },
   {
    "name": "Paramount+",
-   "checked": "2026-12-25",
+   "checked": "2026-12-24",
    "plans": [
     {
      "name": "Essential",
@@ -285,7 +285,7 @@
   },
   {
    "name": "Apple TV",
-   "checked": "2026-12-25",
+   "checked": "2026-12-24",
    "plans": [
     {
      "name": "Monthly",
@@ -307,7 +307,7 @@
   },
   {
    "name": "YouTube Premium",
-   "checked": "2026-12-25",
+   "checked": "2026-12-24",
    "plans": [
     {
      "name": "Premium Lite",
@@ -393,7 +393,7 @@
   },
   {
    "name": "Spotify",
-   "checked": "2026-12-25",
+   "checked": "2026-12-24",
    "plans": [
     {
      "name": "Individual",
@@ -464,7 +464,7 @@
   },
   {
    "name": "Apple Music",
-   "checked": "2026-12-25",
+   "checked": "2026-12-24",
    "plans": [
     {
      "name": "Individual",
@@ -528,7 +528,7 @@
   {
    "name": "Tidal",
    "group": "music",
-   "checked": "2026-12-25",
+   "checked": "2026-12-24",
    "plans": [
     {
      "name": "Individual",
@@ -590,7 +590,7 @@
   },
   {
    "name": "YouTube Music",
-   "checked": "2026-12-25",
+   "checked": "2026-12-24",
    "plans": [
     {
      "name": "Individual",
@@ -664,7 +664,7 @@
   },
   {
    "name": "iCloud+",
-   "checked": "2026-12-25",
+   "checked": "2026-12-24",
    "plans": [
     {
      "name": "50 GB",
@@ -744,7 +744,7 @@
   },
   {
    "name": "Google One",
-   "checked": "2026-12-25",
+   "checked": "2026-12-24",
    "plans": [
     {
      "name": "Basic, 100 GB",
@@ -801,7 +801,7 @@
   },
   {
    "name": "Microsoft 365",
-   "checked": "2026-12-25",
+   "checked": "2026-12-24",
    "plans": [
     {
      "name": "Personal",
@@ -885,7 +885,7 @@
   },
   {
    "name": "ChatGPT",
-   "checked": "2026-12-25",
+   "checked": "2026-12-24",
    "plans": [
     {
      "name": "Go",
@@ -939,7 +939,7 @@
   },
   {
    "name": "Claude",
-   "checked": "2026-12-25",
+   "checked": "2026-12-24",
    "plans": [
     {
      "name": "Pro",
@@ -1007,7 +1007,7 @@
   },
   {
    "name": "Amazon Prime",
-   "checked": "2026-12-25",
+   "checked": "2026-12-24",
    "plans": [
     {
      "name": "Prime Video only",
@@ -1060,7 +1060,7 @@
     "Hulu"
    ],
    "source": "https://www.disneyplus.com/welcome/disney-hulu-hbo-max-bundle",
-   "checked": "2026-12-25",
+   "checked": "2026-12-24",
    "ads": true
   },
   {
@@ -1072,7 +1072,7 @@
     "Hulu"
    ],
    "source": "https://www.disneyplus.com/welcome/disney-hulu-hbo-max-bundle",
-   "checked": "2026-12-25"
+   "checked": "2026-12-24"
   },
   {
    "name": "Disney+, Hulu and HBO Max, with ads",
@@ -1084,7 +1084,7 @@
     "HBO Max"
    ],
    "source": "https://www.disneyplus.com/welcome/disney-hulu-hbo-max-bundle",
-   "checked": "2026-12-25",
+   "checked": "2026-12-24",
    "ads": true
   },
   {
@@ -1097,7 +1097,7 @@
     "HBO Max"
    ],
    "source": "https://www.disneyplus.com/welcome/disney-hulu-hbo-max-bundle",
-   "checked": "2026-12-25"
+   "checked": "2026-12-24"
   },
   {
    "name": "Apple One Individual",
@@ -1109,7 +1109,7 @@
     "iCloud+"
    ],
    "source": "https://www.apple.com/apple-one/",
-   "checked": "2026-12-25",
+   "checked": "2026-12-24",
    "gb": 50,
    "also": "Apple Arcade"
   },
@@ -1123,7 +1123,7 @@
     "iCloud+"
    ],
    "source": "https://www.apple.com/apple-one/",
-   "checked": "2026-12-25",
+   "checked": "2026-12-24",
    "gb": 200,
    "also": "Apple Arcade and family sharing"
   },
@@ -1137,7 +1137,7 @@
     "iCloud+"
    ],
    "source": "https://www.apple.com/ca/apple-one/",
-   "checked": "2026-12-25",
+   "checked": "2026-12-24",
    "gb": 50,
    "also": "Apple Arcade"
   },
@@ -1151,7 +1151,7 @@
     "iCloud+"
    ],
    "source": "https://www.apple.com/ca/apple-one/",
-   "checked": "2026-12-25",
+   "checked": "2026-12-24",
    "gb": 200,
    "also": "Apple Arcade and family sharing"
   },
@@ -1165,7 +1165,7 @@
     "iCloud+"
    ],
    "source": "https://www.apple.com/apple-one/",
-   "checked": "2026-12-25",
+   "checked": "2026-12-24",
    "gb": 2000,
    "also": "Apple Arcade, Fitness+, News+ and family sharing"
   },
@@ -1179,7 +1179,7 @@
     "iCloud+"
    ],
    "source": "https://www.apple.com/ca/apple-one/",
-   "checked": "2026-12-25",
+   "checked": "2026-12-24",
    "gb": 2000,
    "also": "Apple Arcade, Fitness+, News+ and family sharing"
   },
@@ -1192,7 +1192,7 @@
     "Crave"
    ],
    "source": "https://help.disneyplus.com/article/disneyplus-en-ca-price",
-   "checked": "2026-12-25",
+   "checked": "2026-12-24",
    "ads": true
   },
   {
@@ -1204,7 +1204,7 @@
     "Crave"
    ],
    "source": "https://help.disneyplus.com/article/disneyplus-en-ca-price",
-   "checked": "2026-12-25"
+   "checked": "2026-12-24"
   }
  ]
 }
