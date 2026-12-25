@@ -1,9 +1,9 @@
 {
- "version": 1,
+ "version": 3,
  "services": [
   {
    "name": "Netflix",
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "plans": [
     {
      "name": "Standard with ads",
@@ -43,12 +43,11 @@
      "price": "23.99",
      "source": "https://help.netflix.com/en/node/24926/ca"
     }
-   ],
-   "group": "video"
+   ]
   },
   {
    "name": "Disney+",
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "plans": [
     {
      "name": "With ads",
@@ -103,12 +102,11 @@
      "source": "https://help.disneyplus.com/article/disneyplus-en-ca-price",
      "yearly": true
     }
-   ],
-   "group": "video"
+   ]
   },
   {
    "name": "Hulu",
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "plans": [
     {
      "name": "With ads",
@@ -131,12 +129,11 @@
      "price": "21.49",
      "source": "https://help.hulu.com/article/hulu-how-much-does-hulu-cost"
     }
-   ],
-   "group": "video"
+   ]
   },
   {
    "name": "Crave",
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "plans": [
     {
      "name": "Standard with ads",
@@ -151,12 +148,11 @@
      "price": "22.00",
      "source": "https://www.crave.ca/en/subscribe"
     }
-   ],
-   "group": "video"
+   ]
   },
   {
    "name": "HBO Max",
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "plans": [
     {
      "name": "Basic with ads",
@@ -176,13 +172,34 @@
      "currency": "USD",
      "price": "22.99",
      "source": "https://www.hbomax.com/"
+    },
+    {
+     "name": "Basic with ads, paid yearly",
+     "currency": "USD",
+     "price": "109.99",
+     "source": "https://www.hbomax.com/",
+     "yearly": true,
+     "ads": true
+    },
+    {
+     "name": "Standard, paid yearly",
+     "currency": "USD",
+     "price": "184.99",
+     "source": "https://www.hbomax.com/",
+     "yearly": true
+    },
+    {
+     "name": "Premium, paid yearly",
+     "currency": "USD",
+     "price": "229.99",
+     "source": "https://www.hbomax.com/",
+     "yearly": true
     }
-   ],
-   "group": "video"
+   ]
   },
   {
    "name": "Paramount+",
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "plans": [
     {
      "name": "Essential",
@@ -205,18 +222,16 @@
      "ads": true,
      "note": "This plan may show ads."
     }
-   ],
-   "group": "video"
+   ]
   },
   {
    "name": "Peacock",
    "checked": "2026-12-23",
-   "plans": [],
-   "group": "video"
+   "plans": []
   },
   {
    "name": "Apple TV",
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "plans": [
     {
      "name": "Monthly",
@@ -230,12 +245,11 @@
      "price": "14.99",
      "source": "https://www.apple.com/ca/apple-tv/"
     }
-   ],
-   "group": "video"
+   ]
   },
   {
    "name": "YouTube Premium",
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "plans": [
     {
      "name": "Premium Lite",
@@ -280,50 +294,283 @@
      "source": "https://www.youtube.com/premium",
      "yearly": true,
      "note": "It doesn't renew by itself."
+    },
+    {
+     "name": "Family",
+     "currency": "USD",
+     "price": "26.99",
+     "source": "https://www.youtube.com/premium"
+    },
+    {
+     "name": "Family",
+     "currency": "CAD",
+     "price": "22.99",
+     "source": "https://www.youtube.com/premium"
+    },
+    {
+     "name": "Premium Lite Family",
+     "currency": "CAD",
+     "price": "12.99",
+     "source": "https://www.youtube.com/premium",
+     "ads": true,
+     "note": "Music videos can still have ads."
+    }
+   ],
+   "deals": [
+    {
+     "name": "Student",
+     "currency": "USD",
+     "price": "8.99",
+     "source": "https://www.youtube.com/premium/student",
+     "who": "For students. Has to be checked every year."
+    },
+    {
+     "name": "Student",
+     "currency": "CAD",
+     "price": "7.99",
+     "who": "For students. Has to be checked every year.",
+     "source": "https://www.youtube.com/premium/student"
     }
    ]
   },
   {
    "name": "Spotify",
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "plans": [
     {
      "name": "Individual",
      "currency": "USD",
      "price": "12.99",
-     "source": "https://www.spotify.com/us/premium/"
+     "source": "https://www.spotify.com/us/premium/",
+     "match": "music-individual"
     },
     {
      "name": "Individual",
      "currency": "CAD",
      "price": "13.99",
+     "source": "https://www.spotify.com/ca-en/premium/",
+     "match": "music-individual"
+    },
+    {
+     "name": "Duo",
+     "currency": "USD",
+     "price": "18.99",
+     "source": "https://www.spotify.com/us/premium/"
+    },
+    {
+     "name": "Family",
+     "currency": "USD",
+     "price": "21.99",
+     "source": "https://www.spotify.com/us/premium/",
+     "match": "music-family"
+    },
+    {
+     "name": "Duo",
+     "currency": "CAD",
+     "price": "19.99",
      "source": "https://www.spotify.com/ca-en/premium/"
+    },
+    {
+     "name": "Family",
+     "currency": "CAD",
+     "price": "23.99",
+     "source": "https://www.spotify.com/ca-en/premium/",
+     "match": "music-family"
     }
    ],
-   "group": "music"
+   "group": "music",
+   "deals": [
+    {
+     "name": "Student",
+     "currency": "USD",
+     "price": "6.99",
+     "who": "For students at an accredited college or university. Has to be checked.",
+     "source": "https://www.spotify.com/us/premium/"
+    },
+    {
+     "name": "Student",
+     "currency": "CAD",
+     "price": "6.39",
+     "who": "For students at an accredited college or university. Has to be checked. Not in Quebec.",
+     "source": "https://www.spotify.com/ca-en/premium/"
+    }
+   ]
   },
   {
    "name": "Apple Music",
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "plans": [
     {
      "name": "Individual",
      "currency": "USD",
      "price": "11.99",
-     "source": "https://www.apple.com/apple-music/"
+     "source": "https://www.apple.com/apple-music/",
+     "match": "music-individual",
+     "note": "No podcasts or audiobooks."
     },
     {
      "name": "Individual",
      "currency": "CAD",
      "price": "11.99",
-     "source": "https://www.apple.com/ca/apple-music/"
+     "source": "https://www.apple.com/ca/apple-music/",
+     "match": "music-individual",
+     "note": "No podcasts or audiobooks."
+    },
+    {
+     "name": "Family",
+     "currency": "USD",
+     "price": "19.99",
+     "source": "https://www.apple.com/apple-music/",
+     "match": "music-family",
+     "note": "No podcasts or audiobooks."
+    },
+    {
+     "name": "Family",
+     "currency": "CAD",
+     "price": "19.99",
+     "source": "https://www.apple.com/ca/apple-music/",
+     "match": "music-family",
+     "note": "No podcasts or audiobooks."
     }
    ],
-   "group": "music"
+   "group": "music",
+   "deals": [
+    {
+     "name": "Student",
+     "currency": "USD",
+     "price": "6.99",
+     "who": "For college and university students. Has to be checked. Apple TV comes with it.",
+     "source": "https://www.apple.com/apple-music/"
+    },
+    {
+     "name": "Student",
+     "currency": "CAD",
+     "price": "5.99",
+     "who": "For college and university students. Has to be checked. Apple TV comes with it.",
+     "source": "https://www.apple.com/ca/apple-music/"
+    }
+   ]
+  },
+  {
+   "name": "Tidal",
+   "group": "music",
+   "checked": "2026-12-25",
+   "plans": [
+    {
+     "name": "Individual",
+     "currency": "USD",
+     "price": "11.99",
+     "source": "https://tidal.com/pricing",
+     "match": "music-individual",
+     "note": "Music only. Audiobooks aren't listed."
+    },
+    {
+     "name": "Family",
+     "currency": "USD",
+     "price": "19.99",
+     "source": "https://tidal.com/pricing",
+     "match": "music-family",
+     "note": "Music only. Audiobooks aren't listed."
+    },
+    {
+     "name": "Individual",
+     "currency": "CAD",
+     "price": "11.99",
+     "source": "https://tidal.com/pricing",
+     "match": "music-individual",
+     "note": "Music only. Audiobooks aren't listed."
+    },
+    {
+     "name": "Family",
+     "currency": "CAD",
+     "price": "19.99",
+     "source": "https://tidal.com/pricing",
+     "match": "music-family",
+     "note": "Music only. Audiobooks aren't listed."
+    }
+   ],
+   "deals": [
+    {
+     "name": "Student",
+     "currency": "USD",
+     "price": "6.99",
+     "source": "https://tidal.com/pricing",
+     "who": "For students. Has to be checked."
+    },
+    {
+     "name": "Student",
+     "currency": "CAD",
+     "price": "6.39",
+     "source": "https://tidal.com/pricing",
+     "who": "For students. Has to be checked."
+    }
+   ]
+  },
+  {
+   "name": "YouTube Music",
+   "checked": "2026-12-25",
+   "plans": [
+    {
+     "name": "Individual",
+     "currency": "USD",
+     "price": "11.99",
+     "source": "https://www.youtube.com/musicpremium"
+    },
+    {
+     "name": "Individual, 12 months at once",
+     "currency": "USD",
+     "price": "119.99",
+     "source": "https://www.youtube.com/musicpremium",
+     "yearly": true,
+     "note": "It doesn't renew by itself."
+    },
+    {
+     "name": "Family",
+     "currency": "USD",
+     "price": "18.99",
+     "source": "https://www.youtube.com/musicpremium"
+    },
+    {
+     "name": "Individual",
+     "currency": "CAD",
+     "price": "10.99",
+     "source": "https://www.youtube.com/musicpremium"
+    },
+    {
+     "name": "Individual, 12 months at once",
+     "currency": "CAD",
+     "price": "109.99",
+     "source": "https://www.youtube.com/musicpremium",
+     "yearly": true,
+     "note": "It doesn't renew by itself."
+    },
+    {
+     "name": "Family",
+     "currency": "CAD",
+     "price": "16.99",
+     "source": "https://www.youtube.com/musicpremium"
+    }
+   ],
+   "deals": [
+    {
+     "name": "Student",
+     "currency": "USD",
+     "price": "5.99",
+     "source": "https://www.youtube.com/musicpremium",
+     "who": "For students. Has to be checked."
+    },
+    {
+     "name": "Student",
+     "currency": "CAD",
+     "price": "5.49",
+     "source": "https://www.youtube.com/musicpremium",
+     "who": "For students. Has to be checked."
+    }
+   ]
   },
   {
    "name": "iCloud+",
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "plans": [
     {
      "name": "50 GB",
@@ -395,12 +642,11 @@
      "source": "https://support.apple.com/en-us/108047",
      "gb": 12000
     }
-   ],
-   "group": "storage"
+   ]
   },
   {
    "name": "Google One",
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "plans": [
     {
      "name": "Basic, 100 GB",
@@ -444,18 +690,16 @@
      "source": "https://one.google.com/about/plans",
      "gb": 5000
     }
-   ],
-   "group": "storage"
+   ]
   },
   {
    "name": "Dropbox",
    "checked": "2026-12-23",
-   "plans": [],
-   "group": "storage"
+   "plans": []
   },
   {
    "name": "Microsoft 365",
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "plans": [
     {
      "name": "Personal",
@@ -508,12 +752,38 @@
      "price": "145.00",
      "source": "https://www.microsoft.com/en-ca/microsoft-365/buy/compare-all-microsoft-365-products",
      "yearly": true
+    },
+    {
+     "name": "Premium",
+     "currency": "USD",
+     "price": "19.99",
+     "source": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products"
+    },
+    {
+     "name": "Premium, paid yearly",
+     "currency": "USD",
+     "price": "199.99",
+     "source": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products",
+     "yearly": true
+    },
+    {
+     "name": "Premium",
+     "currency": "CAD",
+     "price": "27.00",
+     "source": "https://www.microsoft.com/en-ca/microsoft-365/buy/compare-all-microsoft-365-products"
+    },
+    {
+     "name": "Premium, paid yearly",
+     "currency": "CAD",
+     "price": "270.00",
+     "source": "https://www.microsoft.com/en-ca/microsoft-365/buy/compare-all-microsoft-365-products",
+     "yearly": true
     }
    ]
   },
   {
    "name": "ChatGPT",
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "plans": [
     {
      "name": "Go",
@@ -543,12 +813,11 @@
      "price": "25.00",
      "source": "https://chatgpt.com/pricing"
     }
-   ],
-   "group": "ai"
+   ]
   },
   {
    "name": "Claude",
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "plans": [
     {
      "name": "Pro",
@@ -562,13 +831,49 @@
      "price": "200.00",
      "source": "https://claude.com/pricing",
      "yearly": true
+    },
+    {
+     "name": "Max",
+     "currency": "USD",
+     "price": "100.00",
+     "source": "https://claude.com/pricing"
+    },
+    {
+     "name": "Ultra",
+     "currency": "USD",
+     "price": "200.00",
+     "source": "https://claude.com/pricing"
+    },
+    {
+     "name": "Pro",
+     "currency": "CAD",
+     "price": "28.00",
+     "source": "https://claude.com/pricing"
+    },
+    {
+     "name": "Pro, paid yearly",
+     "currency": "CAD",
+     "price": "280.00",
+     "source": "https://claude.com/pricing",
+     "yearly": true
+    },
+    {
+     "name": "Max",
+     "currency": "CAD",
+     "price": "140.00",
+     "source": "https://claude.com/pricing"
+    },
+    {
+     "name": "Ultra",
+     "currency": "CAD",
+     "price": "280.00",
+     "source": "https://claude.com/pricing"
     }
-   ],
-   "group": "ai"
+   ]
   },
   {
    "name": "Amazon Prime",
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "plans": [
     {
      "name": "Prime Video only",
@@ -591,7 +896,181 @@
      "source": "https://www.amazon.com/gp/help/customer/display.html?nodeId=G34EUPKVMYFW8N2U",
      "yearly": true
     }
+   ],
+   "deals": [
+    {
+     "name": "for Young Adults",
+     "currency": "USD",
+     "price": "7.49",
+     "who": "For people from 18 to 24 years old. Has to be checked.",
+     "source": "https://www.aboutamazon.com/news/retail/amazon-prime-for-young-adults"
+    },
+    {
+     "name": "for Young Adults, paid yearly",
+     "currency": "USD",
+     "price": "69.00",
+     "who": "For people from 18 to 24 years old. Has to be checked.",
+     "source": "https://www.aboutamazon.com/news/retail/amazon-prime-for-young-adults",
+     "yearly": true
+    }
    ]
+  }
+ ],
+ "bundles": [
+  {
+   "name": "Disney+ and Hulu, with ads",
+   "currency": "USD",
+   "price": "12.99",
+   "covers": [
+    "Disney+",
+    "Hulu"
+   ],
+   "source": "https://www.disneyplus.com/welcome/disney-hulu-hbo-max-bundle",
+   "checked": "2026-12-25",
+   "ads": true
+  },
+  {
+   "name": "Disney+ and Hulu Premium",
+   "currency": "USD",
+   "price": "21.99",
+   "covers": [
+    "Disney+",
+    "Hulu"
+   ],
+   "source": "https://www.disneyplus.com/welcome/disney-hulu-hbo-max-bundle",
+   "checked": "2026-12-25"
+  },
+  {
+   "name": "Disney+, Hulu and HBO Max, with ads",
+   "currency": "USD",
+   "price": "21.99",
+   "covers": [
+    "Disney+",
+    "Hulu",
+    "HBO Max"
+   ],
+   "source": "https://www.disneyplus.com/welcome/disney-hulu-hbo-max-bundle",
+   "checked": "2026-12-25",
+   "ads": true
+  },
+  {
+   "name": "Disney+, Hulu and HBO Max, no ads",
+   "currency": "USD",
+   "price": "34.99",
+   "covers": [
+    "Disney+",
+    "Hulu",
+    "HBO Max"
+   ],
+   "source": "https://www.disneyplus.com/welcome/disney-hulu-hbo-max-bundle",
+   "checked": "2026-12-25"
+  },
+  {
+   "name": "Apple One Individual",
+   "currency": "USD",
+   "price": "21.95",
+   "covers": [
+    "Apple TV",
+    "Apple Music",
+    "iCloud+"
+   ],
+   "source": "https://www.apple.com/apple-one/",
+   "checked": "2026-12-25",
+   "gb": 50,
+   "also": "Apple Arcade"
+  },
+  {
+   "name": "Apple One Family",
+   "currency": "USD",
+   "price": "27.95",
+   "covers": [
+    "Apple TV",
+    "Apple Music",
+    "iCloud+"
+   ],
+   "source": "https://www.apple.com/apple-one/",
+   "checked": "2026-12-25",
+   "gb": 200,
+   "also": "Apple Arcade and family sharing"
+  },
+  {
+   "name": "Apple One Individual",
+   "currency": "CAD",
+   "price": "22.95",
+   "covers": [
+    "Apple TV",
+    "Apple Music",
+    "iCloud+"
+   ],
+   "source": "https://www.apple.com/ca/apple-one/",
+   "checked": "2026-12-25",
+   "gb": 50,
+   "also": "Apple Arcade"
+  },
+  {
+   "name": "Apple One Family",
+   "currency": "CAD",
+   "price": "30.95",
+   "covers": [
+    "Apple TV",
+    "Apple Music",
+    "iCloud+"
+   ],
+   "source": "https://www.apple.com/ca/apple-one/",
+   "checked": "2026-12-25",
+   "gb": 200,
+   "also": "Apple Arcade and family sharing"
+  },
+  {
+   "name": "Apple One Premier",
+   "currency": "USD",
+   "price": "39.95",
+   "covers": [
+    "Apple TV",
+    "Apple Music",
+    "iCloud+"
+   ],
+   "source": "https://www.apple.com/apple-one/",
+   "checked": "2026-12-25",
+   "gb": 2000,
+   "also": "Apple Arcade, Fitness+, News+ and family sharing"
+  },
+  {
+   "name": "Apple One Premier",
+   "currency": "CAD",
+   "price": "46.95",
+   "covers": [
+    "Apple TV",
+    "Apple Music",
+    "iCloud+"
+   ],
+   "source": "https://www.apple.com/ca/apple-one/",
+   "checked": "2026-12-25",
+   "gb": 2000,
+   "also": "Apple Arcade, Fitness+, News+ and family sharing"
+  },
+  {
+   "name": "Disney+ and Crave, with ads",
+   "currency": "CAD",
+   "price": "15.75",
+   "covers": [
+    "Disney+",
+    "Crave"
+   ],
+   "source": "https://help.disneyplus.com/article/disneyplus-en-ca-price",
+   "checked": "2026-12-25",
+   "ads": true
+  },
+  {
+   "name": "Disney+ and Crave Premium",
+   "currency": "CAD",
+   "price": "29.25",
+   "covers": [
+    "Disney+",
+    "Crave"
+   ],
+   "source": "https://help.disneyplus.com/article/disneyplus-en-ca-price",
+   "checked": "2026-12-25"
   }
  ]
 }
